@@ -2,6 +2,14 @@
 
 Assembly and Verilog experiment files for a computer organization course.
 
+## Explore the hardware
+
+| Start here | What to look for |
+| --- | --- |
+| [Floating-point unit](./%E5%AE%9E%E9%AA%8C2/fpu.v) | Read the Verilog implementation alongside the assembly experiments. |
+| [Instruction cache](./%E5%AE%9E%E9%AA%8C3/ICache.v) | Trace the instruction cache interface and control logic. |
+| [AXI master](./%E5%AE%9E%E9%AA%8C4/axi_master.v) | Inspect how the master drives the bus interface. |
+
 ## Experiments
 
 | Directory | Contents |
